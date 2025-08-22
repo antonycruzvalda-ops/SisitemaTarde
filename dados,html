@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   
+    <title>juego del dado</title>
+</head>
+<body>
+    <h1>juego de daod casino</h1>
+    <p>Elige el numero de dado de 1 al 6: </p>
+    <imput type="number" id="numero de usiario" min="1" max="6"></imput>
+    <button onclick="jugardado()">Lanzar dado</button>
+    <h3 id="resultado"></h3>
+
+
+    <script>
+        function jugarDado () {
+            const eleccionUsuario = parseInt (document.getElementById("numeroUsuario").value);
+            if (isNaN(eleccionUsuario) eleccionUsuario > 1 eleccionUsuario >6) {
+                document.getElementById ("resultado").textContent="porfavor. ingrese un numero"
+                return;
+            }
+            cost dado = Math.floor(Math.random()* 6)+1;
+            let mensaje ="El dado cayo en "
+        }
+    </script>
+</body>
+</html>
